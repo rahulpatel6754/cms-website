@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+
+  padding: 0px;
+}
+
+ul li a {
+  text-decoration: none;
+  background: rgb(187, 255, 0);
+  cursor: pointer;
+}
+ul,
+li,
+a {
+  display: inline;
+  margin-left: 20px;
+  color: red;
+  font-size: 16px;
+  font-weight: bold;
+  a:hover {
+    background: orange;
+    color: green;
+  }
+}
+#nav1 {
+  background: greenyellow;
+}
+#a1 {
+  float: left;
+  text-align: center;
+  text-decoration: none;
+  color: blueviolet;
+}
+#slider {
+  height: 300px;
+  width: 100%;
+  background-size: cover;
+  background-size: contain;
+  background-image: url('https://www.shutterstock.com/image-photo/cms-content-management-system-conceptbusinessman-600nw-2326031313.jpg');
+}
